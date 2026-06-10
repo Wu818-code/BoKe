@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "buildCommand": "npm install && npm --prefix frontend install && npm --prefix backend install && npm --prefix frontend run build",
+  "buildCommand": "npm run build",
   "builds": [
     {
       "src": "frontend/package.json",
